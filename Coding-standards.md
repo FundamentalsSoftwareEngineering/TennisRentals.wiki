@@ -1,8 +1,8 @@
 ## Coding Standards
 
-```
-#### Naming conventions for local variables, global variables, constants and functions:
 
+#### Naming conventions for local variables, global variables, constants and functions:
+```
 -All variable names must begin with a letter of the alphabet or an underscore( _ ).
  
 -Local variables should be named using camel case lettering starting with small letter (e.g. localData) whereas Global variables names should start with a capital letter (e.g. GlobalData). 
@@ -17,9 +17,9 @@
 
 -The name of the function must describe the reason of using the function clearly and briefly.
 ```
-```
-#### Indentation:
 
+#### Indentation:
+```
 -There must be a space after giving a comma between two function arguments.
 
 -Each nested block should be properly indented and spaced.
@@ -28,13 +28,14 @@
 
 -All braces should start from a new line and the code following the end of braces also start from a new line.
 ```
-```
+
 #### Error return values and exception handling conventions:
+```
 -All functions that encountering an error condition should either return a 0 or 1 for simplifying the debugging.
 ```
-```
-#### Code should be well documented:
 
+#### Code should be well documented:
+```
 -The code should be properly commented for understanding easily.
  
 -The comment should not restate what the code is doing.
