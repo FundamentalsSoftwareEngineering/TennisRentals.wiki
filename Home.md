@@ -40,5 +40,4 @@ Mirică Marius - Developer
 Sîrb Cristina - Developer 
 ```
 
-
 ### 2019 FILS - Politechnica University of Bucharest
